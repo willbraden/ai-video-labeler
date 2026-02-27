@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "video-labeler"
+version = "0.1.0"
+description = "Rename video files based on their content using Claude AI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "anthropic>=0.40.0",
+]
+
+[project.scripts]
+video-labeler = "video_labeler:main"
+
+[tool.setuptools]
+py-modules = ["video_labeler"]
